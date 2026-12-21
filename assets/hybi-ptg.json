@@ -1,0 +1,11 @@
+{
+  "include": ["HyBi.pswx", "bi_frt.f90", "MMC_Library"],
+  "changes": [
+    {"page":"@global","id":551078980,"name":"Rf","key":"value","old":"50","new":"50"},
+    {"page":"@settings","key":"time_duration","old":"2","new":"2.1"},
+    {"page":"Main","id":1047274560,"defn":"master:var_switch","name":"PTG","key":"Value","old":"0","new":"1"},
+    {"page":"Main","id":402003913,"defn":"master:var_switch","name":"PTP","key":"Value","old":"1","new":"0"},
+    {"page":"Main","id":496194178,"defn":"master:tfaultn","key":"TF","old":"1.2 [s]","new":"1.2 [s]"},
+    {"page":"Main","id":496194178,"defn":"master:tfaultn","key":"DF","old":"0.05 [s]","new":"0.05 [s]"}
+  ]
+}

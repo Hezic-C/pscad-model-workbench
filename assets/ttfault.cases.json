@@ -1,0 +1,50 @@
+{
+  "project": "TTfault.pscx",
+  "output_dir": "batch_results",
+  "mode": "fast",
+  "channels": [
+    "Ub1",
+    "Ub1_R2",
+    "Uf1",
+    "U1",
+    "I1"
+  ],
+  "components": {
+    "fault_location": 1060027517,
+    "selector": 1306013399
+  },
+  "rf_global": "Rf",
+  "cases_name": "pilot",
+  "cases": [
+    {
+      "name": "PG1_base",
+      "location": 1,
+      "rf": 200
+    },
+    {
+      "name": "PG2",
+      "location": 2,
+      "rf": 200
+    },
+    {
+      "name": "P2P1",
+      "location": 3,
+      "rf": 200
+    },
+    {
+      "name": "P2P2",
+      "location": 4,
+      "rf": 200
+    },
+    {
+      "name": "PG1_R20",
+      "location": 1,
+      "rf": 20
+    },
+    {
+      "name": "PG1_return",
+      "location": 1,
+      "rf": 200
+    }
+  ]
+}

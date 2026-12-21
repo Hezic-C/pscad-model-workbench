@@ -1,0 +1,6 @@
+# PSCAD 5.x / Python 3.10+；先确认使用的解释器能导入与本机适配的 mhi.pscad
+lxml>=4.9
+numpy>=1.23
+matplotlib>=3.6
+openpyxl>=3.0
+# 实机另需与 PSCAD 配套的 mhi.pscad / mhi.common；离线自测不依赖这两个包。

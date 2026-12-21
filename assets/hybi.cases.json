@@ -1,0 +1,67 @@
+{
+  "project": "HyBi.pscx",
+  "output_dir": "hybi_results",
+  "mode": "safe",
+  "profile": "hybi-frt",
+  "controller_log": "poles.txt",
+  "channels": [
+    "PdcA_Pos",
+    "PdcA_Neg",
+    "PdcA1",
+    "PdcC_Pos",
+    "PdcC_Neg",
+    "PdcC1"
+  ],
+  "rf_global": "Rf",
+  "cases_name": "HyBi_FRT",
+  "cases": [
+    {
+      "name": "normal_before",
+      "rf": 50,
+      "params": {
+        "1047274560": {
+          "Value": 0
+        },
+        "402003913": {
+          "Value": 0
+        }
+      }
+    },
+    {
+      "name": "PTG",
+      "rf": 50,
+      "params": {
+        "1047274560": {
+          "Value": 1
+        },
+        "402003913": {
+          "Value": 0
+        }
+      }
+    },
+    {
+      "name": "PTP",
+      "rf": 50,
+      "params": {
+        "1047274560": {
+          "Value": 0
+        },
+        "402003913": {
+          "Value": 1
+        }
+      }
+    },
+    {
+      "name": "normal_after",
+      "rf": 50,
+      "params": {
+        "1047274560": {
+          "Value": 0
+        },
+        "402003913": {
+          "Value": 0
+        }
+      }
+    }
+  ]
+}

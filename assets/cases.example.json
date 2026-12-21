@@ -1,0 +1,15 @@
+{
+  "project": "TwoEndCableOHLai.pscx",
+  "output_dir": "batch_results",
+  "mode": "fast",
+  "channels": ["Utb1", "Usb1", "Us0", "Usf1"],
+  "components": {"fault_location": 370408280},
+  "rf_global": "Rf",
+  "cases_name": "pilot",
+  "cases": [
+    {"name":"PG3_D50_R20", "location":5, "rf":20, "globals":{"Tline1":50,"Tline2":150}},
+    {"name":"P2P3_D50_R20", "location":6, "rf":20, "globals":{"Tline1":50,"Tline2":150}},
+    {"name":"PG3_D50_R100", "location":5, "rf":100, "globals":{"Tline1":50,"Tline2":150}},
+    {"name":"PG3_D120_R20", "location":5, "rf":20, "globals":{"Tline1":120,"Tline2":80}}
+  ]
+}

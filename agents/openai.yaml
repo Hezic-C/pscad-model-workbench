@@ -1,0 +1,4 @@
+interface:
+  display_name: "PSCAD 建模与控制验证工作台"
+  short_description: "修改 MMC 控制器、复现保护策略、批量仿真并核对波形与日志"
+  default_prompt: "使用 $pscad-model-workbench 盘点我的 PSCAD 工程，按任务选取控制、批跑或验证模块，在独立副本上完成我要求的工作。"

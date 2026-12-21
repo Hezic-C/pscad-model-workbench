@@ -1,0 +1,17 @@
+{
+  "include": [],
+  "changes": [
+    {
+      "page": "@settings",
+      "key": "StartType",
+      "old": "1",
+      "new": "0"
+    },
+    {
+      "page": "@settings",
+      "key": "time_duration",
+      "old": "0.02",
+      "new": "1.21"
+    }
+  ]
+}
